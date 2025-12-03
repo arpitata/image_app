@@ -74,5 +74,6 @@ if uploaded is not None:
         cut = int(w * 0.7)
         p70 = img[:, :cut]
         p30 = img[:, cut:]
-*
-
+        st.subheader("Vertical 70-30 Cut")
+        st.image([cv2.cvtColor(p70, cv2.COLOR_BGR2RGB), cv2.cvtColor(p30, cv2.COLOR_BGR2RGB)],
+                 caption=["70%", "30%"], use_column_width=True)
